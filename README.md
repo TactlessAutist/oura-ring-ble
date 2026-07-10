@@ -25,6 +25,10 @@ What it does not do yet:
 - Decode the inner payload layout for most sensor event types, because the reverse-engineered spec currently documents event tags and framing but not the full field layout of each event body.
 - Guarantee compatibility with pre-Ring-4 hardware.
 
+## Coexisting with the phone app
+
+The ring holds one BLE connection at a time. While this client is connected, your phone cannot be, so either disconnect the ring in the Oura app or turn the phone's Bluetooth off first. When you are done, the phone reconnects on its own and the app syncs normally. Nothing about using this client breaks the pairing, because the auth key is shared, not moved.
+
 ## Install
 
 ```bash
