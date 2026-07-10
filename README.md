@@ -27,7 +27,7 @@ What it does not do yet:
 
 ## Coexisting with the phone app
 
-The ring holds one BLE connection at a time. While this client is connected, your phone cannot be, so either disconnect the ring in the Oura app or turn the phone's Bluetooth off first. When you are done, the phone reconnects on its own and the app syncs normally. Nothing about using this client breaks the pairing, because the auth key is shared, not moved.
+The ring holds one BLE connection at a time, so the phone app and this client cannot be connected simultaneously. Disconnect one to use the other; the phone reconnects and syncs as usual afterward.
 
 ## Install
 
