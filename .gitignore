@@ -1,0 +1,39 @@
+# Secrets / config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal data exports and captured ring data
+*.json
+*.log
+oura_dashboard.html
+event_dump_*.json
+exhaustive_*.json
+discovery_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+.venv/
+venv/
+env/
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+.claude/
